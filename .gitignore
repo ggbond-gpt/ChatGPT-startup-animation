@@ -1,0 +1,13 @@
+/work/node_modules/
+/work/Cinema/
+/work/Eclipse.wav
+/work/*.jpg
+__pycache__/
+*.pdb
+*.user
+*.log
+*.zip
+Thumbs.db
+.DS_Store
+.vs/
+.vscode/
